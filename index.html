@@ -1,0 +1,246 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIDHI | 23rd Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<section id="lockScreen">
+  <div class="lock-split lock-image">
+    <div class="portrait-shell">
+      <img src="images/lock-photo.jpeg" alt="Vidhi lock screen">
+      <div class="portrait-caption">
+        <span>Issue 23</span>
+        <h1>VIDHI</h1>
+        <p>23rd Edition • Private Access</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="lock-split lock-panel">
+    <div class="access-card">
+      <span class="edition">PRIVATE ACCESS</span>
+      <h2>For Vidhi</h2>
+      <p class="intro">A quiet invitation to an intimate magazine issue devoted to you.</p>
+      <div class="passcode-container">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+      <div id="errorText" class="error-text"></div>
+      <div class="keypad">
+        <button onclick="enterDigit('1')">1</button>
+        <button onclick="enterDigit('2')">2</button>
+        <button onclick="enterDigit('3')">3</button>
+        <button onclick="enterDigit('4')">4</button>
+        <button onclick="enterDigit('5')">5</button>
+        <button onclick="enterDigit('6')">6</button>
+        <button onclick="enterDigit('7')">7</button>
+        <button onclick="enterDigit('8')">8</button>
+        <button onclick="enterDigit('9')">9</button>
+        <button class="empty"></button>
+        <button onclick="enterDigit('0')">0</button>
+        <button onclick="deleteDigit()">⌫</button>
+      </div>
+      <button id="enterBtn" onclick="checkPassword()">Enter</button>
+    </div>
+  </div>
+</section>
+
+<section id="loadingScreen">
+  <div class="loading-shell">
+    <span class="loading-label">Collecting Memories...</span>
+    <div class="loading-bar">
+      <div class="progress"></div>
+    </div>
+  </div>
+</section>
+
+<main id="mainContent" class="hidden">
+  <section id="coverStory" class="panel reveal">
+    <div class="cover-grid cover-grid--single">
+      <div class="cover-copy">
+        <span>THE COVER STORY</span>
+        <div class="cover-divider"></div>
+        <h1>The girl who makes ordinary moments unforgettable.</h1>
+        <p>Every page in this issue is written for the quiet confidence, warmth and timeless beauty that you bring to every room.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="memoryChapters" class="panel reveal">
+    <div class="section-head">
+      <span>MEMORY CHAPTERS</span>
+      <h2>Moments crafted like editorials, each frame a memory.</h2>
+    </div>
+    <div class="chapters-grid">
+      <article class="chapter">
+        <div class="chapter-image">
+          <img src="images/photo14.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 01</span>
+          <h3>Grace</h3>
+          <p>You have a warmth about you that makes people feel at home. It's one of the things I love most about you. No matter where we are or what's going on in my life, being with you always feels safe and familiar. You've become a place of comfort for me, and I don't think you'll ever fully realize how much that means to me.
+</p>
+        </div>
+      </article>
+      <article class="chapter reverse">
+        <div class="chapter-image">
+          <img src="images/photo3.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 02</span>
+          <h3>Radiance</h3>
+          <p>You carry a kind of light that makes difficult days easier and good days even better. When I look back at some of the happiest moments of my life, you're there in almost all of them. You've been such a big part of my journey, and it's hard to imagine what my school life, my memories, or even who I am today would look like without you in them.</p>
+        </div>
+      </article>
+      <article class="chapter">
+        <div class="chapter-image">
+          <img src="images/photo4.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 03</span>
+          <h3>Presence</h3>
+          <p>One of my favorite things about you is simply your presence. Some people become a part of your life, but you've become a part of who I am. With you, I can be completely myself—the happy, messy, confused, emotional version of me. I've never had to put on a mask around you, and that kind of comfort is one of the rarest and most precious gifts you've given me.AND THANKYOU SO MUCH FOR THAT
+
+I AM TRULY GRATEFUL.
+</p>
+        </div>
+      </article>
+      <article class="chapter reverse">
+        <div class="chapter-image">
+          <img src="images/photo5.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 04</span>
+          <h3>Elegance</h3>
+          <p>There's something so effortlessly elegant about you—not just in the way you carry yourself, but in the way you treat people. You have a kindness and sincerity that never goes out of style. Being around you has always felt familiar, comforting, and safe, like coming home after a long day.
+</p>
+        </div>
+      </article>
+      <article class="chapter">
+        <div class="chapter-image">
+          <img src="images/photo6.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 05</span>
+          <h3>Joy</h3>
+          <p>You have this incredible ability to bring joy into people's lives without even trying. Whether we're laughing over something completely silly or just sitting together doing nothing, being with you somehow makes everything feel lighter and happier.
+</p>
+        </div>
+      </article>
+      <article class="chapter reverse">
+        <div class="chapter-image">
+          <img src="images/photo7.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 06</span>
+          <h3>Authenticity</h3>
+          <p>What makes you so special to me is how real you are. Around you, I've never felt judged for being too emotional, too quiet, too messy, or too much. You've always accepted me as I am, and your authenticity gave me the courage to be myself too.
+</p>
+        </div>
+      </article>
+      <article class="chapter">
+        <div class="chapter-image">
+          <img src="images/photo8.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 07</span>
+          <h3>Serenity</h3>
+          <p>One of the things I cherish most about you is the sense of peace you bring into my life. No matter how overwhelmed, anxious, or confused I am, talking to you somehow makes everything feel a little less heavy. You don't always need the perfect words—you just have a way of understanding me that makes me feel less alone.
+</p>
+        </div>
+      </article>
+      <article class="chapter reverse">
+        <div class="chapter-image">
+          <img src="images/photo9.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 08</span>
+          <h3>Luminescence</h3>
+          <p>If there's one thing I've learned from loving you as my best friend, it's that some people bring light wherever they go. You've brightened so many chapters of my life, and even on the days when I couldn't see the good in myself, you somehow did.</p>
+        </div>
+      </article>
+      <article class="chapter">
+        <div class="chapter-image">
+          <img src="images/photo10.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 09</span>
+          <h3>Vintage Soul</h3>
+          <p>There's something about you that makes even the smallest moments worth remembering. When I look back at our years together, it's not just the big milestones I cherish—it's the random conversations, shared glances in class, silly jokes, and ordinary days that somehow became unforgettable because you were there.</p>
+        </div>
+      </article>
+      <article class="chapter reverse">
+        <div class="chapter-image">
+          <img src="images/photo2.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 10</span>
+          <h3>Ethereal</h3>
+          <p>Sometimes I look at you and wonder how someone can be so effortlessly beautiful. Like, seriously, how? Every time I see you, you're somehow glowing.There are moments when you look so stunning that I genuinely start questioning whether you're a real person or some kind of goddess who accidentally ended up on Earth. Are your feet even touching the ground?</p>
+        </div>
+      </article>
+      <article class="chapter">
+        <div class="chapter-image">
+          <img src="images/photo12.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 11</span>
+          <h3>Reflection</h3>
+          <p>If there's one thing I've learned while reflecting on our friendship, it's how much of my happiness is tied to the memories we've made together. You've been a part of so many moments that I hold close to my heart, and I know I'll be carrying those memories with me for the rest of my life.</p>
+        </div>
+      </article>
+      <article class="chapter reverse">
+        <div class="chapter-image">
+          <img src="images/photo13.jpeg" alt="Memorable portrait">
+        </div>
+        <div class="chapter-copy">
+          <span>CHAPTER 12</span>
+          <h3>Timeless</h3>
+          <p>You've been there through so many chapters, so many changes, and so many memories that it's impossible to tell my story without telling yours tooNo, but seriously, I don't think I could tell my story without mentioning your name. You're a part of so many of my memories, so many of my happiest moments, and so much of who I am today. If I tried to tell the story of my life and leave you out of it, it would feel incomplete—because you've been such an important part of it.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="letterSection" class="panel reveal">
+    <div class="letter-paper">
+      <div class="letter-label">Letter From The Editor</div>
+      <h2>Dear Vidhi,</h2>
+      <div id="letterContent" class="letter-content"></div>
+    </div>
+  </section>
+
+  <section id="finalCover" class="panel reveal">
+    <div class="final-cover">
+      <video class="final-cover-video" autoplay muted loop>
+        <source src="video/WhatsApp Video 2026-06-18 at 21.51.20.mp4" type="video/mp4">
+      </video>
+      <audio id="finalAudio" class="final-cover-audio" loop>
+        <source src="video/audio/WhatsApp Audio 2026-06-18 at 21.56.07.mp4" type="audio/mp4">
+      </audio>
+      <div class="final-cover-overlay"></div>
+      <div class="final-cover-content">
+        <span>Limited Edition</span>
+        <h1>HAPPY BIRTHDAY VIDHI</h1>
+        <p>A cinematic ending was necessary.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
